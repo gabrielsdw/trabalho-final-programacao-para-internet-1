@@ -1,0 +1,34 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.phone-stage {
+  width: min(100%, 392px);
+}
+
+.status-message {
+  margin: 0 auto;
+  padding: 18px 22px;
+  width: 100%;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 30px 60px rgba(111, 136, 178, 0.24);
+  text-align: center;
+  color: var(--text-strong);
+}
+
+.status-message.error {
+  color: #b42318;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
